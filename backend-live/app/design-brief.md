@@ -1,0 +1,3 @@
+# הפלאפל של הסודן — חיבור הזמנות קיים למסד נתונים
+Scope: backend migration and persistence repair; preserve the existing GitHub Pages storefront, established olive/orange branding, Hebrew copy and ordering UI. No new marketing frontend or animation redesign. Existing user-requested animation stays on GitHub Pages.
+Storage: D1 structured orders, private admin access hashes, 24-hour HttpOnly sessions. Public endpoints only accept validated order requests and return individual status with a capability token. Management APIs require a server-side session. CORS only permits the original storefront origin.
